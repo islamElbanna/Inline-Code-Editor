@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Inline Code Editor",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Turn a focused element into an Editor.",
   "permissions": [
     "activeTab",
